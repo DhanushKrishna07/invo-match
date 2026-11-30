@@ -1,0 +1,27 @@
+{
+  "po_number": "PO-2026-1001",
+  "vendor_id": "VEND-001",
+  "vendor_name_snapshot": "Acme Office Supplies Pvt Ltd",
+  "currency": "INR",
+  "approval_status": "Approved",
+  "approved_net_amount": 50000.00,
+  "approved_tax_amount": 9000.00,
+  "approved_gross_amount": 59000.00,
+  "remaining_amount": 59000.00,
+  "tolerance_percent": 2.0,
+  "tolerance_amount": 100.0,
+  "po_date": "2026-06-01",
+  "line_items": [
+    {
+      "line_number": 1,
+      "sku": "DESK-CHAIR-01",
+      "description": "Ergonomic Office Chair",
+      "quantity": 10,
+      "unit_price": 5000.00,
+      "tax_rate": 18,
+      "line_net_amount": 50000.00,
+      "line_tax_amount": 9000.00,
+      "line_gross_amount": 59000.00
+    }
+  ]
+}
