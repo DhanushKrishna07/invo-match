@@ -13,3 +13,5 @@ data/postgres/
 invoices/*
 !invoices/.gitkeep
 Task 2 Round 3 Technical Assignment.pdf
+skill-package/
+invo-match-skill.zip
